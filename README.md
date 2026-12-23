@@ -1,4 +1,4 @@
-**固件构成**：[![ImmortalWrt](https://img.shields.io/badge/X86--64-ImmortalWrt-ff69b4.svg?style=flat&logo=appveyor)](https://github.com/immortalwrt/immortalwrt)  [![LiBwrt](https://img.shields.io/badge/LiBwrt-LiBwrt-da70d6.svg?style=flat&logo=appveyor)](https://github.com/LiBwrt/LiBwrt)  [![VIKINGYFY](https://img.shields.io/badge/Owrt-VIKINGYFY-32C955.svg?style=flat&logo=appveyor)](https://github.com/VIKINGYFY/immortalwrt)  [![padavanonly](https://img.shields.io/badge/MTK-padavanonly-29b1d6.svg?style=flat&logo=appveyor)](https://github.com/padavanonly/immortalwrt-mt798x-6.6)
+**固件构成**：[![ImmortalWrt](https://img.shields.io/badge/X86--64-ImmortalWrt-ff69b4.svg?style=flat&logo=appveyor)](https://github.com/immortalwrt/immortalwrt)  [![LiBwrt](https://img.shields.io/badge/LiBwrt-LiBwrt-da70d6.svg?style=flat&logo=appveyor)](https://github.com/LiBwrt/LiBwrt)  [![padavanonly](https://img.shields.io/badge/MTK-padavanonly-29b1d6.svg?style=flat&logo=appveyor)](https://github.com/padavanonly/immortalwrt-mt798x-6.6)
 
 ## 特别提示 [![](https://img.shields.io/badge/-个人免责声明-FFFFFF.svg)](#特别提示-)
 
